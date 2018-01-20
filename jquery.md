@@ -1,28 +1,30 @@
-1、dom元素和juery对象互转
-`
-var domObj0 = document.getElementById("test");
-var $jueryObj = $(domObj);
+### 1.  dom元素和jquery对象互转
 
-var domObj1 = $jueryObj[0];
-`
-2、juery 中的ready()写法：
-`
-$(function(){
-    //your code
-});
+    var domObj0 = document.getElementById("test");
+    
+    var $jueryObj = $(domObj);
 
-$(document).ready(function(){
-    //your code
-});
+    var domObj1 = $jueryObj[0];
 
-jQuery(function(){
-    //your code
-});
 
-jQuery(document).ready(function(){
+### 2. juery 中的ready()写法：
+
+* `$(function(){
     //your code
-});
-`
+});`
+
+* `$(document).ready(function(){
+    //your code
+});`
+
+* `jQuery(function(){
+    //your code
+});`
+
+* `jQuery(document).ready(function(){
+    //your code
+});`
+
 
 
 
